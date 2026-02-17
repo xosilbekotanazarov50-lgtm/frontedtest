@@ -1,0 +1,60 @@
+.home-page {
+  padding-top: 16px;
+}
+
+.home-header {
+  margin-bottom: 20px;
+}
+
+.home-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.search-box {
+  display: flex;
+  gap: 8px;
+  background-color: var(--tg-theme-secondary-bg-color);
+  border-radius: 12px;
+  padding: 4px;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 8px 12px;
+  font-size: 16px;
+  color: var(--tg-theme-text-color);
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: var(--tg-theme-hint-color);
+}
+
+.search-btn {
+  padding: 8px 16px;
+  background-color: var(--tg-theme-button-color);
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 360px) {
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.load-more-container {
+  text-align: center;
+  margin-bottom: 20px;
+}
